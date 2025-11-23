@@ -1,0 +1,13 @@
+categories:
+  - bluetooth-speaker
+  - phone-cases
+  - smart-watches
+  - usb-c-cables
+  - led-lighting
+pages_per_category: 3
+output_csv: data/raw_products.csv
+cleaned_csv: data/cleaned_products.csv
+sqlite_db: data/banggood.db
+sql_server:
+  enabled: false
+  connection_string: "DRIVER={ODBC Driver 17 for SQL Server};SERVER=your_server;DATABASE=your_db;UID=sa;PWD=your_password"
